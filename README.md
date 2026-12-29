@@ -6,7 +6,7 @@
 
 You bought a great mouse. You shouldn't need a bulky app to use it.
 
-- **Make every button work for you.** Shortcuts, Mission Control, desktop switching and gestures.
+- **Put your extra buttons to work.** Shortcuts, Mission Control, desktop switching and gestures.
 - **Get the feel right.** Pointer speed, wheel mode and scroll direction, saved for each mouse.
 - **Then forget it's there.** No account. No ads. No tracking. Pay once.
 
