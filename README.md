@@ -2,7 +2,7 @@
 
 # Replace your bulky mouse app
 
-**Mouselet is a tiny alternative to Logi Options+ for the Logitech MX Anywhere 3S and LIFT on Mac.**
+**Mouselet is a tiny alternative to Logi Options+ for Logitech MX and LIFT mice on Mac.**
 
 You bought a great mouse. You shouldn't need a bulky app to use it.
 
@@ -21,7 +21,7 @@ Coming soon to the Mac App Store.
 ### What you need
 
 - A Mac with Apple silicon and macOS 13 or later
-- A Logitech mouse connected **by Bluetooth**. Tested with the MX Anywhere 3S and LIFT.
+- A Logitech MX or LIFT mouse connected **by Bluetooth**. Tested with the MX Anywhere 3S and LIFT. Available controls depend on your mouse.
 - Bolt and Unifying USB receivers are not supported.
 
 ### Set it up
@@ -68,4 +68,4 @@ If this policy changes, the new version will be posted on this page. For privacy
 
 ---
 
-Mouselet is not affiliated with or endorsed by Logitech. Logitech, Logi Options+, MX Anywhere and LIFT are trademarks of Logitech.
+Mouselet is not affiliated with or endorsed by Logitech. Logitech, Logi Options+, MX, MX Anywhere and LIFT are trademarks of Logitech.
